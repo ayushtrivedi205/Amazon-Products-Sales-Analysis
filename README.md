@@ -4,12 +4,6 @@ A Power BI dashboard providing a comprehensive view of Amazon product sales perf
 
 ---
 
-## 🖼️ Dashboard Preview
-
-![Sales Analysis Dashboard](Screenshot__7_.png)
-
----
-
 ## 📌 Overview
 
 This dashboard tracks year-to-date (YTD) and quarter-to-date (QTD) sales metrics across Amazon product categories. It enables quick identification of top products, seasonal trends, and category-level performance.
